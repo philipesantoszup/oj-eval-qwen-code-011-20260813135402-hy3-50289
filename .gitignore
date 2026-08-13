@@ -1,0 +1,5 @@
+# Build / test artifacts
+build/*.bin
+build/*.out
+build/*.err
+build/*.diff
